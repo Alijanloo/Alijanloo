@@ -1,18 +1,20 @@
 # 👋 Hi, I'm Ali Janloo
 
-* Computer Science graduate from **Ferdowsi University of Mashhad**  
-* Passionate about **NLP, and machine learning**  
-* Converting charming ideas into real-world applications.
+I'm an AI engineer at [Smilinno](https://smilinno.com/) and an M.Eng. student in Artificial Intelligence at Ferdowsi University of Mashhad, where I earned my B.Sc. in Computer Science.
 
----
+At Smilinno, I build tools that help customer service teams see what people ask about and how well their questions get answered. One system groups CRM records and live chats into topics and tracks how they change over time. Another uses language models to evaluate support interactions from CRM records and audio recordings.
 
-## What I Do
-- ⚙️ **ML Engineering** — Developing agentic chatbots and AI solutions at [Parstech](https://parstechai.com/).
-- 📚 **Research** — Keeping up with academic research in AI and machine learning.
-- 🚀 **AI Development & Data Science** — Building open-source tools in Python for automation and data analysis in my spare time.
+Previously, I built more than 10 agents for Parschat at [ParsTech AI](https://parstechai.com/). I improved RAGAS faithfulness by **20%** by keeping each text chunk connected to its parent document, and cut API latency by **40%** with asynchronous FastAPI and Redis.
 
+## Selected projects
 
----
+- **[MultiModalRag](https://github.com/Alijanloo/MultiModalRag)** indexes text, tables, and images from complex PDFs for retrieval-augmented generation using Docling and TableFormer.
+- **[Pdf2Table](https://github.com/Alijanloo/Pdf2Table)** reconstructs tables from digital and scanned PDFs and exports their rows and cells as JSON.
+- **[Retail Shelf Monitoring](https://github.com/Alijanloo/Retail-Shelf-Monitoring)** detects out-of-stock products in real time from existing camera feeds using YOLO, MobileNetV3, and FAISS.
+
+## Research
+
+I co-authored a [2026 paper on using machine learning to resolve secondary structure topology in cryo-EM maps](https://doi.org/10.3390/ijms27104388) in the *International Journal of Molecular Sciences*.
 
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -38,5 +40,6 @@
 ---
 
 ## 🌐 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-janloo/)
+
+[Website](https://alijanloo.github.io/) · [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-janloo/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahmoodjanlooali@gmail.com)
