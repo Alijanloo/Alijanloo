@@ -19,7 +19,6 @@ At [ParsTech AI](https://parstechai.com/), I built Parschat agents that could tu
 - **Model serving** · vLLM, SGLang, ONNX Runtime, TensorRT
 - **APIs and background jobs** · Python, FastAPI, asyncio, Celery, RabbitMQ
 - **Search and storage** · Elasticsearch, PostgreSQL, MongoDB, Redis
-- **Deployment** · Docker, GitHub Actions
 
 ---
 
