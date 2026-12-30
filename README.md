@@ -1,20 +1,14 @@
-# 👋 Hi, I'm Ali Janloo
+# Hey, I'm Ali 👋
 
-I'm an AI engineer at [Smilinno](https://smilinno.com/) and an M.Eng. student in Artificial Intelligence at Ferdowsi University of Mashhad, where I earned my B.Sc. in Computer Science.
+I like getting machines to make sense of messy inputs. Around here, that might mean pulling a table out of a scanned PDF or spotting an empty shelf on a shaky camera feed.
 
-At Smilinno, I build tools that help customer service teams see what people ask about and how well their questions get answered. One system groups CRM records and live chats into topics and tracks how they change over time. Another uses language models to evaluate support interactions from CRM records and audio recordings.
+I'm an AI engineer at [Smilinno](https://smilinno.com/), where I build tools that spot recurring questions in customer chats and evaluate support calls. I'm also working toward my M.Eng. in AI at Ferdowsi University of Mashhad.
 
-At [ParsTech AI](https://parstechai.com/), I built AI agents for Parschat, designed a hierarchical retrieval pipeline that preserved document context to reduce hallucinations in AI-generated answers, and built an asynchronous API with FastAPI and Redis.
-
-## Selected projects
+## Things I've built
 
 - **[MultiModalRag](https://github.com/Alijanloo/MultiModalRag)** indexes text, tables, and images from complex PDFs for retrieval-augmented generation using Docling and TableFormer.
 - **[Pdf2Table](https://github.com/Alijanloo/Pdf2Table)** reconstructs tables from digital and scanned PDFs and exports their rows and cells as JSON.
 - **[Retail Shelf Monitoring](https://github.com/Alijanloo/Retail-Shelf-Monitoring)** detects out-of-stock products in real time from existing camera feeds using YOLO, MobileNetV3, and FAISS.
-
-## Research
-
-I co-authored a [2026 paper on using machine learning to resolve secondary structure topology in cryo-EM maps](https://doi.org/10.3390/ijms27104388) in the *International Journal of Molecular Sciences*.
 
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
