@@ -4,7 +4,7 @@ I'm an AI engineer at [Smilinno](https://smilinno.com/) and an M.Eng. student in
 
 At Smilinno, I build tools that help customer service teams see what people ask about and how well their questions get answered. One system groups CRM records and live chats into topics and tracks how they change over time. Another uses language models to evaluate support interactions from CRM records and audio recordings.
 
-At [ParsTech AI](https://parstechai.com/), I built AI agents for Parschat, developed a retrieval pipeline that kept text passages linked to their source documents, and built an asynchronous API with FastAPI and Redis.
+At [ParsTech AI](https://parstechai.com/), I built AI agents for Parschat, designed a hierarchical retrieval pipeline that preserved document context to reduce hallucinations in AI-generated answers, and built an asynchronous API with FastAPI and Redis.
 
 ## Selected projects
 
