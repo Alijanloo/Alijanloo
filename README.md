@@ -4,6 +4,8 @@ I like getting machines to make sense of messy inputs. Around here, that might m
 
 I'm an AI engineer at [Smilinno](https://smilinno.com/), where I build tools that spot recurring questions in customer chats and evaluate support calls. I'm also working toward my M.Eng. in AI at Ferdowsi University of Mashhad.
 
+At [ParsTech AI](https://parstechai.com/), I built Parschat agents that could turn a shopper’s wish list into product recommendations. Under the hood, I used hierarchical retrieval to give agents the context behind each search result and an async FastAPI layer with Redis to handle concurrent requests.
+
 ## Things I've built
 
 - **[MultiModalRag](https://github.com/Alijanloo/MultiModalRag)** indexes text, tables, and images from complex PDFs for retrieval-augmented generation using Docling and TableFormer.
